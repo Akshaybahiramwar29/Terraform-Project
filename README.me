@@ -1,0 +1,129 @@
+# Terraform AWS VPC & EC2 Project
+
+## Project Overview
+
+This project demonstrates how to use Terraf inorm to provision AWS infrastructure in a clean and cost-effective way. 
+The infrastructure includes a custom VPC, public subnet, Internet Gateway, route table, and two EC2 instances launched with user data scripts.
+
+This project is suitable for DevOps / Cloud fresher roles and showcases Infrastructure as Code (IaC) best practices.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Technologies Used
+
+Terraform
+
+AWS CLI
+
+AWS (EC2, VPC, Subnet, Route Table, Internet Gateway, Security Group, Route table Association)
+
+Linux (User Data scripts)
+
+Git & GitHub
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Architecture Components
+
+Custom VPC
+
+Public Subnet
+
+Internet Gateway
+
+Route Table & Association
+
+2 EC2 Instances (Ubuntu)
+
+User Data scripts for automation
+--------------------------------------------------------------------------------------------------
+
+## Project Structure
+
+terraform-project/
+# main.tf           # VPC, Subnet, IGW, Route Table, EC2 resources
+# provider.tf       # AWS provider configuration
+# variable.tf       # Input variables
+# output.tf         # Output values (VPC ID, Subnet ID, EC2 Public IPs)
+# userdata.sh       # User data for EC2 instance 1
+# userdata.sh      # User data for EC2 instance 2
+# README.md         # Project documentation
+
+---------------------------------------------------------------------------------------------------
+
+## How to Run This Project
+
+1. Configure AWS Credentials
+
+Make sure AWS CLI is configured:
+
+aws configure
+
+2. Initialize Terraform
+
+terraform init
+
+3. Validate Configuration
+
+terraform validate
+
+4.Apply Infrastructure
+
+terraform apply
+
+Type yes when prompted.
+
+----------------------------------------------------------------------------------------------------------
+
+## Outputs
+
+After successful deployment, Terraform will display:
+
+VPC ID
+
+Subnet ID
+
+Internet Gateway ID
+
+Route Table ID
+
+EC2 Instance 1 Public IP
+
+EC2 Instance 2 Public IP
+
+
+You can also view outputs anytime using:
+
+terraform output
+
+-----------------------------------------------------------------------------------------------------------
+
+## Cleanup Resources
+
+To destroy all created resources:
+
+terraform destroy
+
+
+----------------------------------------------------------------------------------------------------------
+
+# Best Practices Followed
+
+Separate files for provider, variables, outputs
+
+No hardcoded AWS resource IDs
+
+Infrastructure managed via Terraform state
+
+Cost-effective (No Load Balancer used)
+
+----------------------------------------------------------------------------------------------------------
+
+## Author
+
+Akshay Bahiramwar
+Aspiring DevOps Engineer | AWS | Linux | Terraform
+
+
+## Note
+
+This project avoids paid services like ALB to minimize AWS costs while still demonstrating core cloud infrastructure concepts.
